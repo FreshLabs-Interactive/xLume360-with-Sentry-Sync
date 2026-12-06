@@ -1,0 +1,8 @@
+{
+  "icon": "docs/icon.png",
+  "banner": "docs/banner.png",
+  "screenshots": ["screenshot1.png", "screenshot2.png"],
+  "requirements": ["RGH / JTAG or BadUpdate", "Dashlaunch"],
+  "featured": false,
+  "download": ".zip"
+}
